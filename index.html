@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; font-family:sans-serif; background:#f0f0f0; padding:20px;">
+    <div style="background:white; padding:20px; border-radius:10px; display:inline-block; box-shadow:0 2px 10px rgba(0,0,0,0.1);">
+        <h2>Mera To-Do App</h2>
+        <input type="text" id="task" placeholder="Kaam likhen..." style="padding:8px; border-radius:5px; border:1px solid #ccc;">
+        <button onclick="add()" style="padding:8px 15px; background:#28a745; color:white; border:none; border-radius:5px; cursor:pointer;">Add</button>
+        <ul id="list" style="text-align:left; list-style:none; padding:10px 0;"></ul>
+    </div>
+    <script>
+        function add() {
+            var val = document.getElementById('task').value;
+            if(val) {
+                var li = document.createElement('li');
+                li.style.background = "#eee";
+                li.style.margin = "5px 0";
+                li.style.padding = "8px";
+                li.style.borderRadius = "5px";
+                li.textContent = val;
+                document.getElementById('list').appendChild(li);
+                document.getElementById('task').value = "";
+            }
+        }
+    </script>
+</body>
+</html>
